@@ -8,5 +8,9 @@ updates:
       github-actions:
         patterns:
           - "*"
+      security:
+        applies-to: security-updates
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
     commit-message:
       prefix: "ci"
